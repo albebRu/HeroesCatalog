@@ -25,12 +25,6 @@
 - `:database` — SQLDelight схемы и Driver.
 - `:core` — Общие компоненты и утилиты.
 
-## Сборка и запуск
-1. Склонируйте репозиторий.
-2. Выполните Gradle Sync.
-3. Запустите задачу `./gradlew assembleDebug` для генерации APK.
-4. APK будет доступен в корне проекта под именем `app-debug.apk`.
-
 ## Скриншоты
 <img width="372" height="812" alt="изображение" src="https://github.com/user-attachments/assets/5d7992d4-6d56-43e9-acf5-0e9d5552da9c" />
 <img width="374" height="782" alt="изображение" src="https://github.com/user-attachments/assets/7a124464-ca95-484a-9bb6-a6822411683a" />
