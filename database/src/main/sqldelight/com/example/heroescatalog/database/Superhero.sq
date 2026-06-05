@@ -1,0 +1,36 @@
+import kotlin.Boolean;
+
+CREATE TABLE superheroEntity (
+    id INTEGER NOT NULL PRIMARY KEY,
+    name TEXT NOT NULL,
+    realName TEXT NOT NULL,
+    publisher TEXT NOT NULL,
+    imageUrl TEXT NOT NULL,
+    description TEXT NOT NULL,
+    isFavorite INTEGER AS Boolean NOT NULL DEFAULT 0,
+    intelligence INTEGER NOT NULL,
+    strength INTEGER NOT NULL,
+    speed INTEGER NOT NULL,
+    durability INTEGER NOT NULL,
+    power INTEGER NOT NULL,
+    combat INTEGER NOT NULL
+);
+
+selectAll:
+SELECT * FROM superheroEntity ORDER BY isFavorite DESC, name ASC;
+
+selectByPublisher:
+SELECT * FROM superheroEntity WHERE publisher = :publisher ORDER BY isFavorite DESC, name ASC;
+
+selectById:
+SELECT * FROM superheroEntity WHERE id = :id;
+
+insertSuperhero:
+INSERT OR REPLACE INTO superheroEntity(id, name, realName, publisher, imageUrl, description, isFavorite, intelligence, strength, speed, durability, power, combat)
+VALUES ?;
+
+updateFavorite:
+UPDATE superheroEntity SET isFavorite = :isFavorite WHERE id = :id;
+
+deleteAll:
+DELETE FROM superheroEntity;
